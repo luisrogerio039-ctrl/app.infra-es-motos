@@ -1,0 +1,5 @@
+{
+  "name": "PMESP - Consulta Operacional de Infrações",
+  "description": "Aplicativo tático para consulta de infrações de trânsito focado em motocicletas, com identidade visual da Polícia Militar de São Paulo e busca dinâmica ocultando resultados irrelevantes.",
+  "requestFramePermissions": []
+}
